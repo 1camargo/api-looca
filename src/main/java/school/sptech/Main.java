@@ -3,7 +3,6 @@ package school.sptech;
 import com.github.britooo.looca.api.core.Looca;
 import com.github.britooo.looca.api.group.rede.Rede;
 import com.github.britooo.looca.api.group.rede.RedeInterface;
-import com.github.britooo.looca.api.util.Conexao;
 import com.github.britooo.looca.api.util.Conversor;
 import org.springframework.jdbc.core.BeanPropertyRowMapper;
 import org.springframework.jdbc.core.JdbcTemplate;
